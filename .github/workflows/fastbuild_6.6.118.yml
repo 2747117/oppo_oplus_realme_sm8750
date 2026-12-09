@@ -831,7 +831,7 @@ jobs:
             --title "${{ env.TAG_HEAD }}-${{ env.FULL_VERSION }}" \
             --notes-file release_notes.md \
             release_zips/AnyKernel3_*.zip
-            
+
       - name: 附带 SukiSU Nova 管理器 APK
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
