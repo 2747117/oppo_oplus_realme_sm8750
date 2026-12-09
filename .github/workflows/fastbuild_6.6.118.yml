@@ -832,7 +832,7 @@ jobs:
             --notes-file release_notes.md \
             release_zips/AnyKernel3_*.zip
             
-                  - name: 附带 SukiSU Nova 管理器 APK
+      - name: 附带 SukiSU Nova 管理器 APK
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -841,7 +841,7 @@ jobs:
           mkdir -p apk
           gh release download v3.0.0 \
             --repo SukiSU-Nova/SukiSU-Nova \
-            --pattern "*arm64*.apk" \
+            --pattern "*.apk" \
             --dir apk
           ls -lh apk
           gh release upload "$TAG" apk/*.apk \
